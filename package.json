@@ -1,0 +1,16 @@
+{
+  "name": "clue-builder",
+  "version": "1.0.0",
+  "description": "Clue builder for spelling bee game.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "tcjr",
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "zod": "^4.3.6"
+  }
+}
